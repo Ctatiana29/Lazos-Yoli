@@ -1,9 +1,9 @@
-
-  import Navbar from "./Components/Navbar";
-  import Hero from "./Components/Hero";
-  import Catalogo from "./Components/Catalogo";
-  import Contacto from "./Components/Contacto";
-  import Footer from "./Components/Footer";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Catalogo from "./components/Catalogo";
+import Contacto from "./components/Contacto";
+import Footer from "./components/Footer";
+import ProductCard from "./components/ProductCard";
 
   import "./App.css";
 
