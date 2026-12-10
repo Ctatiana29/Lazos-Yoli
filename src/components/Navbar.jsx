@@ -7,7 +7,7 @@ function Navbar() {
 
       <nav className="nav-content">
         <a href="#inicio" className="logo">
-          ୨୧ Lazos Yoli
+          ୨୧ Lazos Yoli's
         </a>
 
         <div className="nav-links">

@@ -27,14 +27,13 @@ function Hero() {
       <div className="hero-image-container">
 
         <img
-          src="/images/portada.jpg"
+          src="/images/inicio.png"
           alt="Lazo de satén en el cabello"
           className="hero-image"
         />
 
         <div className="image-caption">
           <span>EL SATÉN, NUESTRO CLÁSICO</span>
-          <span>01 / LOOKBOOK</span>
         </div>
 
       </div>

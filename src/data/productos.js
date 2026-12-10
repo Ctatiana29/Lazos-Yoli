@@ -1,50 +1,50 @@
 export const productos = [
   {
     id: 1,
-    nombre: "Rosa de Seda",
+    nombre: "Lazo de Perlas",
     categoria: "Clásicos",
-    descripcion: "Satén rosa empolvado, suave y ligero.",
-    precio: 12,
-    imagen: "/images/lazo-rosa.jpg"
+    descripcion: "Cinta Gross, suave y ligero.",
+    precio:50,
+    imagen: "/images/clasicos.jpeg",
   },
   {
     id: 2,
-    nombre: "Gran Magnolia",
+    nombre: "Lazo Doble",
     categoria: "Grandes",
-    descripcion: "Lazo XL de satén marfil con caída larga.",
-    precio: 18,
-    imagen: "/images/lazo-marfil.jpg"
+    descripcion: "Lazo de cin ta gross con caída larga.",
+    precio: 50,
+    imagen: "/images/grande.jpeg",
   },
   {
     id: 3,
-    nombre: "Dulce Encanto",
+    nombre: "Lazo en Par",
     categoria: "Pequeños",
     descripcion: "Lazos delicados para cualquier ocasión.",
-    precio: 10,
-    imagen: "/images/lazo-pequeno.jpg"
+    precio: 50,
+    imagen: "/images/pequeno.jpeg",
   },
   {
     id: 4,
-    nombre: "Noche Elegante",
+    nombre: "Lazo Coquette",
     categoria: "Elegantes",
-    descripcion: "Lazo de terciopelo negro con detalle perlado.",
-    precio: 15,
-    imagen: "/images/lazo-negro.jpg"
+    descripcion: "Tela de raso elegante.",
+    precio: 70,
+    imagen: "/images/elegantes.jpeg",
   },
   {
     id: 5,
     nombre: "Hecho para Ti",
     categoria: "Personalizados",
-    descripcion: "Lazo de lino con inicial bordada.",
-    precio: 20,
-    imagen: "/images/lazo-personalizado.jpg"
+    descripcion: "Lazo de cinta gross con detalles personalizados.",
+    precio: 50,
+    imagen: "/images/personalizado.jpeg",
   },
   {
     id: 6,
-    nombre: "Jardín Secreto",
+    nombre: "Lazo Brillante",
     categoria: "Colecciones especiales",
-    descripcion: "Organza floral para ocasiones especiales.",
-    precio: 24,
-    imagen: "/images/lazo-floral.jpg"
+    descripcion: "Organza  para ocasiones especiales.",
+    precio: 60,
+    imagen: "/images/especiales.jpeg",
   }
 ];

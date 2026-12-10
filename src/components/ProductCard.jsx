@@ -24,7 +24,7 @@ function ProductCard({ producto }) {
           <h3>{producto.nombre}</h3>
 
           <span className="product-price">
-            ${producto.precio}
+            C${producto.precio}
           </span>
 
         </div>

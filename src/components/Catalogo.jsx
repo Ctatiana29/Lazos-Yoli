@@ -62,7 +62,7 @@ function Catalogo() {
 
       <div className="catalog-meta">
         <span>{productosFiltrados.length} MODELOS</span>
-        <span>PRECIOS EN USD</span>
+        <span>PRECIOS EN NIO</span>
       </div>
 
       <div className="products-grid">

@@ -30,7 +30,7 @@ function Contacto() {
       <div className="contact-image">
 
         <img
-          src="/images/contacto.jpg"
+          src="/images/regalo.png"
           alt="Caja de regalo decorada con un lazo"
           loading="lazy"
         />

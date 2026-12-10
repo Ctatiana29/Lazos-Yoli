@@ -1,32 +1,20 @@
 function Footer() {
   return (
-    <footer className="footer">
+    <footer>
+  <p className="footer-brand">୨୧ Lazos Yoli's</p>
 
-      <div className="footer-content">
+  <nav className="footer-links">
+    <a href="#inicio">Inicio</a>
+    <span>·</span>
+    <a href="#catalogo">Catálogo</a>
+    <span>·</span>
+    <a href="#contacto">Contacto</a>
+  </nav>
 
-        <a href="#inicio" className="footer-logo">
-          ୨୧ Lazos Yoli
-        </a>
-
-        <div className="footer-links">
-          <a href="#inicio">Inicio</a>
-          <a href="#catalogo">Catálogo</a>
-          <a href="#contacto">Contacto</a>
-        </div>
-
-      </div>
-
-      <div className="footer-bottom">
-
-        <span>© Lazos Yoli</span>
-
-        <span>
-          Catálogo visual · Pedidos por WhatsApp
-        </span>
-
-      </div>
-
-    </footer>
+  <p className="footer-copy">
+    © Lazos Yoli <span>·</span> Catálogo visual <span>·</span> Pedidos por WhatsApp
+  </p>
+</footer>
   );
 }
 
