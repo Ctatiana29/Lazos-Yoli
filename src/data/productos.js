@@ -5,7 +5,7 @@ export const productos = [
     categoria: "Clásicos",
     descripcion: "Cinta Gross, suave y ligero.",
     precio:50,
-    imagen: "/images/clasicos.jpeg",
+    imagen: "./images/clasicos.jpeg",
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ export const productos = [
     categoria: "Grandes",
     descripcion: "Lazo de cin ta gross con caída larga.",
     precio: 50,
-    imagen: "/images/grande.jpeg",
+    imagen: "./images/grande.jpeg",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const productos = [
     categoria: "Pequeños",
     descripcion: "Lazos delicados para cualquier ocasión.",
     precio: 50,
-    imagen: "/images/pequeno.jpeg",
+    imagen: "./images/pequeno.jpeg",
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const productos = [
     categoria: "Elegantes",
     descripcion: "Tela de raso elegante.",
     precio: 70,
-    imagen: "/images/elegantes.jpeg",
+    imagen: "./images/elegantes.jpeg",
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ export const productos = [
     categoria: "Personalizados",
     descripcion: "Lazo de cinta gross con detalles personalizados.",
     precio: 50,
-    imagen: "/images/personalizado.jpeg",
+    imagen: "./images/personalizado.jpeg",
   },
   {
     id: 6,
@@ -45,6 +45,6 @@ export const productos = [
     categoria: "Colecciones especiales",
     descripcion: "Organza  para ocasiones especiales.",
     precio: 60,
-    imagen: "/images/especiales.jpeg",
+    imagen: "./images/especiales.jpeg",
   }
 ];
