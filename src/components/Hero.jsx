@@ -27,7 +27,7 @@ function Hero() {
       <div className="hero-image-container">
 
         <img
-          src="./images/inicio.png"
+          src={`${import.meta.env.BASE_URL}images/inicio.png`}
           alt="Lazo de satén en el cabello"
           className="hero-image"
         />
